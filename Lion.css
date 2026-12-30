@@ -1,0 +1,13 @@
+
+
+
+ /* HEADER */
+@import url('https://googleapis.com');
+
+h1 {
+    font-family: "Cinzel Decorative", serif;
+    text-align: center;
+    color: #f4f7f2;
+    font-size: 65px;
+    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8), 0 0 18px rgba(255, 255, 255, 0.5);
+}
