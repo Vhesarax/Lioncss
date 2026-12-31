@@ -1,22 +1,27 @@
-/* HEADER */
-@import url('https://googleapis.com');
-
+/* 1. Hide the original "Name's Den" text */
 h1 {
-    font-family: "Cinzel Decorative", serif;
-    font-size: 40px;
+    font-size: 0 !important;
     text-align: center;
-    text-transform: uppercase !important;
     width: 100%;
+}
 
-    /* Gradient Text (using your dark red as the base—swap hex codes as needed) */
-    background: linear-gradient(180deg, #AE0F0F, #620000);
+/* 2. Add your custom title with your gradient and font */
+h1::after {
+    content: "YOUR CUSTOM TITLE HERE";
+    font-family: "Cinzel Decorative", serif;
+    font-size: 40px !important;
+    text-transform: uppercase !important;
+    display: inline-block;
+
+    /* Gradient Text */
+    background: linear-gradient(180deg, #620000, #C00D0D);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent !important;
 
-    /* Converted text-shadow to drop-shadow so the glow stays behind the gradient */
-    filter: drop-shadow(0 0 6px rgba(0, 10, 255, 0.8)) 
-            drop-shadow(0 0 14px rgba(64, 255, 0, 0.7)) 
-            drop-shadow(0 0 24px rgba(255, 19, 0, 0.6));
+    /* Multi-layered Glow */
+    filter: drop-shadow(0 0 2px rgba(0, 10, 255, 0.8)) 
+            drop-shadow(0 0 10px rgba(64, 255, 0, 0.7)) 
+            drop-shadow(0 0 24px rgba(255, 19, 0, 0.5));
 }
