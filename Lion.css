@@ -64,7 +64,12 @@ h1:hover::after {
     margin: 20px auto;                     /* Centers the box with space above and below */
     max-width: 800px;                      /* Maximum width of the box */
     color: #ffffff;                        /* White text (change to #111111 if your background is bright) */
-    text-align: center;                    /* Text alignment (left, center, or justify) */
+    text-align: center;
+    
+    /* Matching white glow */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
+                0 0 20px rgba(255, 255, 255, 0.4),
+                inset 0 0 8px rgba(255, 255, 255, 0.3);
 }
 
 /* Optional: Add this class too if you want the box to scroll */
@@ -78,10 +83,15 @@ h1:hover::after {
 
 /* MAIN DEN CONTAINER (Usually white) */
 .container.main {
-    background: rgba(255, 255, 255, 0.5) !important; /* Semi-transparent white */
+    background: rgba(255, 255, 255, 0.4) !important; /* Semi-transparent white */
     border: 1px solid #ffffff !important;             /* Optional matching white border */
     border-radius: 10px;                              /* Rounds the outer corners */
     backdrop-filter: blur(4px);                       /* Optional soft blur of background behind it */
+  
+    /* Layered outer + inner border glow */
+    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
+                0 0 25px rgba(255, 255, 255, 0.5),
+                inset 0 0 10px rgba(255, 255, 255, 0.4) !important;
 }
 
 /* INNER LEFT CONTENT COLUMN (Keeps from stacking double opacity) */
@@ -97,43 +107,3 @@ h1:hover::after {
 
 
 /* ----------------------------------------------------------------------------------- */
-
-
-/* MAIN DEN CONTAINER WITH GLOWING WHITE BORDER */
-.container.main {
-    background: rgba(255, 255, 255, 0.3) !important;
-    border: 1px solid #ffffff !important;
-    border-radius: 10px;
-    backdrop-filter: blur(4px);
-    
-    /* Layered outer + inner white glow */
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
-                0 0 25px rgba(255, 255, 255, 0.5),
-                inset 0 0 10px rgba(255, 255, 255, 0.4) !important;
-}
-
-/* CUSTOM TEXT BOX WITH GLOWING WHITE BORDER */
-.custom-box {
-    background: rgba(255, 255, 255, 0.3);
-    border: 1px solid #ffffff;
-    border-radius: 10px;
-    padding: 20px;
-    margin: 20px auto;
-    max-width: 800px;
-    color: #ffffff;
-    text-align: center;
-    
-    /* Matching white glow */
-    box-shadow: 0 0 10px rgba(255, 255, 255, 0.8), 
-                0 0 20px rgba(255, 255, 255, 0.4),
-                inset 0 0 8px rgba(255, 255, 255, 0.3);
-}
-
-
-
-/* ----------------------------------------------------------------------------------- */
-
-
-
-
-
