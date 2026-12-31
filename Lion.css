@@ -35,8 +35,8 @@ h1::after {
 
     /* Multi-layered Glow */
     filter: drop-shadow(0 0 2px rgba(0, 10, 255, 0.8)) 
-            drop-shadow(0 0 4px rgba(64, 255, 0, 0.7)) 
-            drop-shadow(0 0 8px rgba(255, 19, 0, 0.5));
+            drop-shadow(0 0 3px rgba(64, 255, 0, 0.7)) 
+            drop-shadow(0 0 5px rgba(255, 19, 0, 0.5));
 }
 
 
