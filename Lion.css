@@ -35,17 +35,17 @@ h1::after {
 
     /* Multi-layered Glow */
     filter: drop-shadow(0 0 2px rgba(107, 0, 0, 0.5)) 
-            drop-shadow(0 0 3px rgba(107, 0, 0, 0.6)) 
-            drop-shadow(0 0 5px rgba(107, 0, 0, 0.5));
+            drop-shadow(0 0 3px rgba(107, 0, 0, 0.5)) 
+            drop-shadow(0 0 5px rgba(107, 0, 0, 0.4));
 
     transition: filter 0.3s ease, transform 0.3s ease;
 }
 
 /* BRIGHTER GLOW ON MOUSE HOVER */
 h1:hover::after {
-    filter: drop-shadow(0 0 4px rgba(107, 0, 0, 0.8)) 
-            drop-shadow(0 0 5px rgba(107, 0, 0, 0.8)) 
-            drop-shadow(0 0 7px rgba(107, 0, 0, 0.8));
+    filter: drop-shadow(0 0 4px rgba(107, 0, 0, 0.6)) 
+            drop-shadow(0 0 5px rgba(107, 0, 0, 0.6)) 
+            drop-shadow(0 0 7px rgba(107, 0, 0, 0.5));
     transform: scale(1.01); /* Optional subtle zoom on hover */
 }
 
