@@ -1,15 +1,22 @@
-
-
-
- /* HEADER */
+/* HEADER */
 @import url('https://googleapis.com');
 
 h1 {
     font-family: "Cinzel Decorative", serif;
-    text-align: center;
-    color: #780606;
     font-size: 65px;
-    text-shadow: 0 0 5px rgba(0, 10, 255, 0.4), 0 0 10px rgba(64, 255, 0, 0.7), 0 0 24px rgba(255, 19, 0, 0.5);
-	text-transform: uppercase !important;
-}
+    text-align: center;
+    text-transform: uppercase !important;
+    width: 100%;
 
+    /* Gradient Text (using your dark red as the base—swap hex codes as needed) */
+    background: linear-gradient(180deg, #ff2a2a, #780606);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    color: transparent !important;
+
+    /* Converted text-shadow to drop-shadow so the glow stays behind the gradient */
+    filter: drop-shadow(0 0 6px rgba(0, 10, 255, 0.4)) 
+            drop-shadow(0 0 14px rgba(64, 255, 0, 0.7)) 
+            drop-shadow(0 0 24px rgba(255, 19, 0, 0.5));
+}
