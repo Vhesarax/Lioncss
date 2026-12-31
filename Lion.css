@@ -1,3 +1,5 @@
+/* HEADER */
+
 /* 1. Hide the original "Name's Den" text */
 h1 {
     font-size: 0 !important;
@@ -24,4 +26,29 @@ h1::after {
     filter: drop-shadow(0 0 1px rgba(0, 10, 255, 0.8)) 
             drop-shadow(0 0 10px rgba(64, 255, 0, 0.7)) 
             drop-shadow(0 0 24px rgba(255, 19, 0, 0.5));
+}
+
+
+
+/* ----------------------------------------------------------------------------------- */
+
+
+
+/* BOX */
+
+.custom-box {
+    background: rgba(255, 255, 255, 0.25); /* White at 25% opacity */
+    border: 1px solid #ffffff;             /* Solid normal white border */
+    border-radius: 10px;                   /* Rounded corners (change to 0px for sharp corners) */
+    padding: 20px;                         /* Inner spacing around your text */
+    margin: 20px auto;                     /* Centers the box with space above and below */
+    max-width: 800px;                      /* Maximum width of the box */
+    color: #ffffff;                        /* White text (change to #111111 if your background is bright) */
+    text-align: center;                    /* Text alignment (left, center, or justify) */
+}
+
+/* Optional: Add this class too if you want the box to scroll */
+.scroll-box {
+    max-height: 250px;
+    overflow-y: auto;
 }
