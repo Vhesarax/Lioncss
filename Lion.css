@@ -9,7 +9,7 @@ h1 {
     width: 100%;
 
     /* Gradient Text (using your dark red as the base—swap hex codes as needed) */
-    background: linear-gradient(180deg, #ff2a2a, #780606);
+    background: linear-gradient(180deg, #CC1C1C, #780606);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
