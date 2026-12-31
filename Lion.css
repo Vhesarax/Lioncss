@@ -65,16 +65,15 @@ h1::after {
 
 /* ----------------------------------------------------------------------------------- */
 
-
-/* MAIN DEN CONTAINER (Usually solid white/cream) */
+/* MAIN DEN CONTAINER (Usually white) */
 .container.main {
-    background: rgba(255, 255, 255, 0.35) !important; /* Semi-transparent white */
+    background: rgba(255, 255, 255, 0.5) !important; /* Semi-transparent white */
     border: 1px solid #ffffff !important;             /* Optional matching white border */
     border-radius: 10px;                              /* Rounds the outer corners */
     backdrop-filter: blur(4px);                       /* Optional soft blur of background behind it */
 }
 
-/* INNER LEFT CONTENT COLUMN (Keeps it from stacking double opacity) */
+/* INNER LEFT CONTENT COLUMN (Keeps from stacking double opacity) */
 .col-md-9 {
     background: transparent !important;
 }
@@ -91,7 +90,7 @@ h1::after {
 
 /* MAIN DEN CONTAINER WITH GLOWING WHITE BORDER */
 .container.main {
-    background: rgba(255, 255, 255, 0.35) !important;
+    background: rgba(255, 255, 255, 0.5) !important;
     border: 1px solid #ffffff !important;
     border-radius: 10px;
     backdrop-filter: blur(4px);
@@ -104,7 +103,7 @@ h1::after {
 
 /* CUSTOM TEXT BOX WITH GLOWING WHITE BORDER */
 .custom-box {
-    background: rgba(255, 255, 255, 0.25);
+    background: rgba(255, 255, 255, 0.4);
     border: 1px solid #ffffff;
     border-radius: 10px;
     padding: 20px;
