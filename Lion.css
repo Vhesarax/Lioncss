@@ -46,7 +46,7 @@ h1:hover::after {
     filter: drop-shadow(0 0 4px rgba(107, 0, 0, 0.8)) 
             drop-shadow(0 0 5px rgba(107, 0, 0, 0.8)) 
             drop-shadow(0 0 7px rgba(107, 0, 0, 0.8));
-    transform: scale(0.50); /* Optional subtle zoom on hover */
+    transform: scale(1.01); /* Optional subtle zoom on hover */
 }
 
 
