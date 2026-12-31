@@ -1,3 +1,14 @@
+/* PAGE BACKGROUND IMAGE */
+body {
+    background: url('https://i.postimg.cc/NMZk0QmM/1765571798529068.jpg') no-repeat center center fixed !important;
+    background-size: cover !important;
+    background-color: #111111; /* Fallback color while the image loads */
+}
+
+
+/* ----------------------------------------------------------------------------------- */
+
+
 /* HEADER */
 
 /* 1. Hide the original "Name's Den" text */
@@ -29,9 +40,7 @@ h1::after {
 }
 
 
-
 /* ----------------------------------------------------------------------------------- */
-
 
 
 /* BOX */
@@ -141,9 +150,9 @@ h1::after {
     top: -10px;
     width: 3px;
     height: 3px;
-    background: #ffffff;
+    background: #B53C10;
     border-radius: 50%;   /* Makes circles; remove or change for petals/embers */
-    box-shadow: 0 0 8px #ffffff, 0 0 15px #a8ff78; /* Soft glow */
+    box-shadow: 0 0 8px #B53C10, 0 0 15px #a8ff78; /* Soft glow */
     opacity: 0.8;
     animation: fall linear infinite, sway ease-in-out infinite alternate;
 }
