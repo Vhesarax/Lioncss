@@ -34,7 +34,7 @@ h1::after {
     color: transparent !important;
 
     /* Multi-layered Glow */
-    filter: drop-shadow(0 0 2px rgba(107, 0, 0, 0.5)) 
+    filter: drop-shadow(0 0 2px rgba(174, 3, 3, 0.5)) 
             drop-shadow(0 0 3px rgba(107, 0, 0, 0.6)) 
             drop-shadow(0 0 5px rgba(107, 0, 0, 0.5));
 
@@ -43,10 +43,9 @@ h1::after {
 
 /* BRIGHTER GLOW ON MOUSE HOVER */
 h1:hover::after {
-    filter: drop-shadow(0 0 4px rgba(107, 0, 0, 0.8)) 
-            drop-shadow(0 0 5px rgba(107, 0, 0, 0.8)) 
-            drop-shadow(0 0 7px rgba(107, 0, 0, 0.8));
-    transform: scale(1.02); /* Optional subtle zoom on hover */
+    filter: drop-shadow(0 0 3px rgba(174, 3, 3, 0.6)) 
+            drop-shadow(0 0 5px rgba(107, 0, 0, 0.7)) 
+    transform: scale(0.50); /* Optional subtle zoom on hover */
 }
 
 
