@@ -27,16 +27,16 @@ h1::after {
     display: inline-block;
 
     /* Gradient Text */
-    background: linear-gradient(180deg, #620000, #C00D0D);
+    background: linear-gradient(180deg, #AE0000, #620000);
     -webkit-background-clip: text;
     background-clip: text;
     -webkit-text-fill-color: transparent;
     color: transparent !important;
 
     /* Multi-layered Glow */
-    filter: drop-shadow(0 0 2px rgba(0, 10, 255, 0.8)) 
-            drop-shadow(0 0 3px rgba(64, 255, 0, 0.7)) 
-            drop-shadow(0 0 5px rgba(255, 19, 0, 0.5));
+    filter: drop-shadow(0 0 2px rgba(107, 0, 0, 0.8)) 
+            drop-shadow(0 0 3px rgba(107, 0, 0, 0.7)) 
+            drop-shadow(0 0 5px rgba(107, 0, 0, 0.5));
 }
 
 
