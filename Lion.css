@@ -34,8 +34,8 @@ h1::after {
     color: transparent !important;
 
     /* Multi-layered Glow */
-    filter: drop-shadow(0 0 2px rgba(107, 0, 0, 0.8)) 
-            drop-shadow(0 0 3px rgba(107, 0, 0, 0.7)) 
+    filter: drop-shadow(0 0 2px rgba(107, 0, 0, 0.5)) 
+            drop-shadow(0 0 3px rgba(107, 0, 0, 0.6)) 
             drop-shadow(0 0 5px rgba(107, 0, 0, 0.5));
 }
 
@@ -132,65 +132,49 @@ h1::after {
 
 
 
-/* PARTICLE OVERLAY CONTAINER */
-.particle-container {
+/* RAIN PARTICLE OVERLAY */
+.rain-container {
     position: fixed;
     top: 0;
     left: 0;
-    width: 70%;
-    height: 70%;
-    pointer-events: none; /* Lets you click through the particles */
-    z-index: 9999;        /* Floats particles above your boxes and tables */
+    width: 100%;
+    height: 100%;
+    pointer-events: none; /* Lets you click links/buttons behind the rain */
+    z-index: 9999;
     overflow: hidden;
 }
 
-/* INDIVIDUAL PARTICLE STYLE */
-.particle {
+/* INDIVIDUAL RAIN STREAK */
+.raindrop {
     position: absolute;
-    top: -10px;
-    width: 0.2px;
-    height: 0.2px;
-    background: #B53C10;
-    border-radius: 50%;   /* Makes circles; remove or change for petals/embers */
-    box-shadow: 0 0 8px #F2861C, 0 0 15px #FFBF3B; /* Soft glow */
-    opacity: 0.9;
-    animation: fall linear infinite, sway ease-in-out infinite alternate;
+    top: -30px;
+    width: 1.5px;          /* Thin streak width */
+    height: 22px;          /* Length of the raindrop */
+    background: linear-gradient(to bottom, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.65));
+    animation: rain-fall linear infinite;
 }
 
-/* STAGGERED POSITIONS, SPEEDS & SIZES */
-.particle:nth-child(1)  { left: 5%;  animation-duration: 12s, 3s; animation-delay: 0s;   width: 4px; height: 4px; }
-.particle:nth-child(2)  { left: 15%; animation-duration: 16s, 4s; animation-delay: 2s;   width: 7px; height: 7px; }
-.particle:nth-child(3)  { left: 25%; animation-duration: 11s, 3s; animation-delay: 4s;   width: 5px; height: 5px; }
-.particle:nth-child(4)  { left: 35%; animation-duration: 18s, 5s; animation-delay: 1s;   width: 6px; height: 6px; }
-.particle:nth-child(5)  { left: 45%; animation-duration: 14s, 3s; animation-delay: 6s;   width: 4px; height: 4px; }
-.particle:nth-child(6)  { left: 55%; animation-duration: 19s, 4s; animation-delay: 3s;   width: 8px; height: 8px; }
-.particle:nth-child(7)  { left: 65%; animation-duration: 13s, 3s; animation-delay: 5s;   width: 5px; height: 5px; }
-.particle:nth-child(8)  { left: 75%; animation-duration: 15s, 4s; animation-delay: 2s;   width: 6px; height: 6px; }
-.particle:nth-child(9)  { left: 85%; animation-duration: 17s, 5s; animation-delay: 7s;   width: 4px; height: 4px; }
-.particle:nth-child(10) { left: 95%; animation-duration: 12s, 3s; animation-delay: 1s;   width: 7px; height: 7px; }
+/* STAGGERED POSITIONS & SPEEDS */
+.raindrop:nth-child(1)  { left: 4%;  animation-duration: 0.9s;  animation-delay: 0.1s; }
+.raindrop:nth-child(2)  { left: 10%; animation-duration: 1.2s;  animation-delay: 0.6s; }
+.raindrop:nth-child(3)  { left: 17%; animation-duration: 0.8s;  animation-delay: 0.3s; }
+.raindrop:nth-child(4)  { left: 23%; animation-duration: 1.1s;  animation-delay: 0.8s; }
+.raindrop:nth-child(5)  { left: 30%; animation-duration: 0.85s; animation-delay: 0.2s; }
+.raindrop:nth-child(6)  { left: 37%; animation-duration: 1.3s;  animation-delay: 0.5s; }
+.raindrop:nth-child(7)  { left: 44%; animation-duration: 0.95s; animation-delay: 0.9s; }
+.raindrop:nth-child(8)  { left: 51%; animation-duration: 1.15s; animation-delay: 0.4s; }
+.raindrop:nth-child(9)  { left: 58%; animation-duration: 0.8s;  animation-delay: 0.7s; }
+.raindrop:nth-child(10) { left: 65%; animation-duration: 1.25s; animation-delay: 0.1s; }
+.raindrop:nth-child(11) { left: 72%; animation-duration: 0.9s;  animation-delay: 0.6s; }
+.raindrop:nth-child(12) { left: 79%; animation-duration: 1.1s;  animation-delay: 0.3s; }
+.raindrop:nth-child(13) { left: 86%; animation-duration: 0.85s; animation-delay: 0.8s; }
+.raindrop:nth-child(14) { left: 92%; animation-duration: 1.2s;  animation-delay: 0.2s; }
+.raindrop:nth-child(15) { left: 97%; animation-duration: 0.95s; animation-delay: 0.5s; }
 
-/* FALLING & SWAYING ANIMATIONS */
-@keyframes fall {
-    0%   { top: 105vh; opacity: 0; }
-    10%  { opacity: 0.9; }
-    90%  { opacity: 0.9; }
-    100% { top: -10px; opacity: 0; }
+/* FAST DOWNWARD FALL */
+@keyframes rain-fall {
+    0%   { transform: translateY(-30px); opacity: 0; }
+    10%  { opacity: 1; }
+    90%  { opacity: 1; }
+    100% { transform: translateY(105vh); opacity: 0; }
 }
-
-@keyframes sway {
-    0%   { transform: translateX(-25px); }
-    100% { transform: translateX(25px); }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
