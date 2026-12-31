@@ -137,8 +137,8 @@ h1::after {
     position: fixed;
     top: 0;
     left: 0;
-    width: 100%;
-    height: 100%;
+    width: 70%;
+    height: 70%;
     pointer-events: none; /* Lets you click through the particles */
     z-index: 9999;        /* Floats particles above your boxes and tables */
     overflow: hidden;
@@ -148,12 +148,12 @@ h1::after {
 .particle {
     position: absolute;
     top: -10px;
-    width: 1px;
-    height: 1px;
+    width: 0.2px;
+    height: 0.2px;
     background: #B53C10;
     border-radius: 50%;   /* Makes circles; remove or change for petals/embers */
-    box-shadow: 0 0 8px #B53C10, 0 0 15px #a8ff78; /* Soft glow */
-    opacity: 0.8;
+    box-shadow: 0 0 8px #F2861C, 0 0 15px #FFBF3B; /* Soft glow */
+    opacity: 0.9;
     animation: fall linear infinite, sway ease-in-out infinite alternate;
 }
 
